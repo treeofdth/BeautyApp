@@ -1,0 +1,37 @@
+﻿<Window x:Class="BeautyApp.Views.ProductSalesWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:BeautyApp.Views"
+        mc:Ignorable="d"
+        Title="ProductSalesWindow" Height="450" Width="800">
+    <Grid Margin="15">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Grid.Row="0" Orientation="Horizontal" Margin="0,0,0,10">
+            <TextBlock Text="Дата:" VerticalAlignment="Center" Margin="0,0,5,0"/>
+            <DatePicker x:Name="DpSaleDate" Width="130" Margin="0,0,15,0"/>
+            <TextBlock Text="Кол-во:" VerticalAlignment="Center" Margin="0,0,5,0"/>
+            <TextBox x:Name="TxtQuantity" Width="60" Text="1" VerticalContentAlignment="Center" Margin="0,0,15,0"/>
+            <Button Content="Добавить продажу" Click="BtnAddSale_Click" Padding="10,4" Background="#FF4A6D" Foreground="White"/>
+        </StackPanel>
+
+        <DataGrid x:Name="DgSales" Grid.Row="1" AutoGenerateColumns="False" IsReadOnly="True">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="ID" Binding="{Binding ID}" Width="60"/>
+                <DataGridTextColumn Header="Дата и время продажи" Binding="{Binding SaleDate, StringFormat=dd.MM.yyyy HH:mm}" Width="*"/>
+                <DataGridTextColumn Header="Количество" Binding="{Binding Quantity}" Width="110"/>
+            </DataGrid.Columns>
+        </DataGrid>
+
+        <StackPanel Grid.Row="2" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,10,0,0">
+            <Button Content="Удалить запись" Click="BtnDeleteSale_Click" Padding="10,5" Margin="0,0,10,0"/>
+            <Button Content="Закрыть" IsCancel="True" Padding="15,5"/>
+        </StackPanel>
+    </Grid>
+</Window>

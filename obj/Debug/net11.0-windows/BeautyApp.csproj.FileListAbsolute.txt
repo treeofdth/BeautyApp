@@ -1,0 +1,260 @@
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\BeautyApp.exe
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\BeautyApp.deps.json
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\BeautyApp.runtimeconfig.json
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\BeautyApp.runtimeconfig.dev.json
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\BeautyApp.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\BeautyApp.pdb
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Humanizer.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Microsoft.Bcl.Cryptography.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Microsoft.Build.Framework.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Microsoft.CodeAnalysis.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Microsoft.CodeAnalysis.ExternalAccess.RazorCompiler.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Microsoft.CodeAnalysis.Workspaces.MSBuild.Contracts.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Microsoft.Data.SqlClient.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Microsoft.Data.SqlClient.Extensions.Abstractions.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Microsoft.Data.SqlClient.Internal.Logging.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Microsoft.EntityFrameworkCore.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Microsoft.Extensions.DependencyModel.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Microsoft.Extensions.Logging.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Microsoft.IdentityModel.Logging.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Microsoft.NET.StringTools.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Microsoft.SqlServer.Server.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Microsoft.VisualStudio.SolutionPersistence.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Mono.TextTemplating.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\System.Composition.AttributedModel.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\System.Composition.Convention.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\System.Composition.Hosting.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\System.Composition.Runtime.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\System.Composition.TypedParts.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\System.Threading.RateLimiting.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Андрей\source\repos\BeautyApp\obj\Debug\net11.0-windows\BeautyApp.csproj.AssemblyReference.cache
+C:\Users\Андрей\source\repos\BeautyApp\obj\Debug\net11.0-windows\MainWindow.g.cs
+C:\Users\Андрей\source\repos\BeautyApp\obj\Debug\net11.0-windows\App.g.cs
+C:\Users\Андрей\source\repos\BeautyApp\obj\Debug\net11.0-windows\BeautyApp_MarkupCompile.cache
+C:\Users\Андрей\source\repos\BeautyApp\obj\Debug\net11.0-windows\BeautyApp_MarkupCompile.lref
+C:\Users\Андрей\source\repos\BeautyApp\obj\Debug\net11.0-windows\MainWindow.baml
+C:\Users\Андрей\source\repos\BeautyApp\obj\Debug\net11.0-windows\BeautyApp.g.resources
+C:\Users\Андрей\source\repos\BeautyApp\obj\Debug\net11.0-windows\BeautyApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Андрей\source\repos\BeautyApp\obj\Debug\net11.0-windows\BeautyApp.AssemblyInfoInputs.cache
+C:\Users\Андрей\source\repos\BeautyApp\obj\Debug\net11.0-windows\BeautyApp.AssemblyInfo.cs
+C:\Users\Андрей\source\repos\BeautyApp\obj\Debug\net11.0-windows\BeautyApp.csproj.CoreCompileInputs.cache
+C:\Users\Андрей\source\repos\BeautyApp\obj\Debug\net11.0-windows\BeautyApp.csproj.Up2Date
+C:\Users\Андрей\source\repos\BeautyApp\obj\Debug\net11.0-windows\BeautyApp.dll
+C:\Users\Андрей\source\repos\BeautyApp\obj\Debug\net11.0-windows\refint\BeautyApp.dll
+C:\Users\Андрей\source\repos\BeautyApp\obj\Debug\net11.0-windows\BeautyApp.pdb
+C:\Users\Андрей\source\repos\BeautyApp\obj\Debug\net11.0-windows\BeautyApp.genruntimeconfig.cache
+C:\Users\Андрей\source\repos\BeautyApp\obj\Debug\net11.0-windows\ref\BeautyApp.dll
+C:\Users\Андрей\source\repos\BeautyApp\obj\Debug\net11.0-windows\Views\AttachedProductsWindow.g.cs
+C:\Users\Андрей\source\repos\BeautyApp\obj\Debug\net11.0-windows\Views\BulkCostWindow.g.cs
+C:\Users\Андрей\source\repos\BeautyApp\obj\Debug\net11.0-windows\Views\ProductEditWindow.g.cs
+C:\Users\Андрей\source\repos\BeautyApp\obj\Debug\net11.0-windows\Views\Products.g.cs
+C:\Users\Андрей\source\repos\BeautyApp\obj\Debug\net11.0-windows\Views\ProductSalesWindow.g.cs
+C:\Users\Андрей\source\repos\BeautyApp\obj\Debug\net11.0-windows\ProductCardControl.g.cs
+C:\Users\Андрей\source\repos\BeautyApp\obj\Debug\net11.0-windows\Views\ProductsCardsPage.g.cs
+C:\Users\Андрей\source\repos\BeautyApp\obj\Debug\net11.0-windows\GeneratedInternalTypeHelper.g.cs
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\1781670-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\1781674-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\1781675-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\1781676-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\1781678-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\1781679-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\1781680-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\1781693-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\1781695-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\1781696-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\1781711-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\1953276-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\2008486-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\2008488-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\2262226-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\2351755-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\2697576-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\2697586-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\3388879-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\3432442-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\3432453-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\3432465-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\3472591-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\3472601-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\3472602-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\3472604-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\3472608-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\5427580-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\5625224-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\6433979-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\6433981-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\6433982-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\6433984-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\6556449-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\6556451-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\6556452-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\6556453-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\6556454-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\6556455-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\6556457-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\6556458-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\6556459-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\6556460-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\6556461-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\6556462-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\6556463-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\6556464-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\6556465-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\6556466-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\6556469-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\6691687-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\6691688-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\6953158-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\6953159-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\6953160-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\6953169-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\6953176-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\6953177-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\6964195-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\6964196-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\6964197-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\6964198-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\6964199-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\7064314-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\7064315-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\7064320-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\7064322-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\7064323-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\7064324-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\7064326-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\7064330-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\7064333-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\7064334-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\7064335-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\7293278-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\7299376-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\7299377-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\7299378-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\7528031-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\7528032-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\7528034-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\7847905-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\7847906-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\7889950-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\9631437-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\9631438-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\9631439-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\9631442-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\9631443-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\9631445-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\9631446-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\9631447-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\9631448-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\9939700-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\9939701-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\9939704-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\9939709-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\9939710-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\9939714-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\bin\Debug\net11.0-windows\Товары салона красоты\9939719-1.jpg
+C:\Users\Андрей\source\repos\BeautyApp\obj\Debug\net11.0-windows\ProductCardControl.baml
+C:\Users\Андрей\source\repos\BeautyApp\obj\Debug\net11.0-windows\Views\AttachedProductsWindow.baml
+C:\Users\Андрей\source\repos\BeautyApp\obj\Debug\net11.0-windows\Views\BulkCostWindow.baml
+C:\Users\Андрей\source\repos\BeautyApp\obj\Debug\net11.0-windows\Views\ProductEditWindow.baml
+C:\Users\Андрей\source\repos\BeautyApp\obj\Debug\net11.0-windows\Views\Products.baml
+C:\Users\Андрей\source\repos\BeautyApp\obj\Debug\net11.0-windows\Views\ProductSalesWindow.baml
+C:\Users\Андрей\source\repos\BeautyApp\obj\Debug\net11.0-windows\Views\ProductsCardsPage.baml

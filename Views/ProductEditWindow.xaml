@@ -1,0 +1,57 @@
+﻿<Window x:Class="BeautyApp.Views.ProductEditWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:BeautyApp.Views"
+        mc:Ignorable="d"
+        Title="ProductEditWindow" Height="450" Width="800">
+    <Grid Margin="15">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="150"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="90"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Grid.Row="0" Grid.Column="0" Text="ID товара:" VerticalAlignment="Center" Margin="0,5"/>
+        <TextBox Grid.Row="0" Grid.Column="1" Text="{Binding ID}" IsReadOnly="True" Background="#F0F0F0" Margin="0,5"/>
+
+        <TextBlock Grid.Row="1" Grid.Column="0" Text="Наименование:" VerticalAlignment="Center" Margin="0,5"/>
+        <TextBox Grid.Row="1" Grid.Column="1" Text="{Binding Title}" Margin="0,5"/>
+
+        <TextBlock Grid.Row="2" Grid.Column="0" Text="Стоимость (руб.):" VerticalAlignment="Center" Margin="0,5"/>
+        <TextBox Grid.Row="2" Grid.Column="1" Text="{Binding Cost}" Margin="0,5"/>
+
+        <TextBlock Grid.Row="3" Grid.Column="0" Text="Производитель:" VerticalAlignment="Center" Margin="0,5"/>
+        <ComboBox Grid.Row="3" Grid.Column="1" x:Name="CmbManufacturer"
+                  SelectedItem="{Binding Manufacturer}" DisplayMemberPath="Name" Margin="0,5"/>
+
+        <TextBlock Grid.Row="4" Grid.Column="0" Text="Описание:" VerticalAlignment="Top" Margin="0,5"/>
+        <TextBox Grid.Row="4" Grid.Column="1" Text="{Binding Description}"
+                 TextWrapping="Wrap" AcceptsReturn="True" VerticalScrollBarVisibility="Auto" Margin="0,5"/>
+
+        <CheckBox Grid.Row="5" Grid.Column="1" Content="Товар активен" IsChecked="{Binding IsActive}" Margin="0,8"/>
+
+        <TextBlock Grid.Row="6" Grid.Column="0" Text="Изображение:" VerticalAlignment="Top" Margin="0,5"/>
+        <StackPanel Grid.Row="6" Grid.Column="1" Orientation="Horizontal" Margin="0,5">
+            <Border BorderBrush="Gray" BorderThickness="1" Width="110" Height="110" Margin="0,0,15,0">
+                <Image x:Name="ImgPreview" Source="{Binding FullImagePath}" Stretch="Uniform"/>
+            </Border>
+            <Button Content="Выбрать фото..." Click="BtnSelectImage_Click" VerticalAlignment="Top" Padding="10,5"/>
+        </StackPanel>
+
+        <StackPanel Grid.Row="7" Grid.ColumnSpan="2" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,10,0,0">
+            <Button Content="Сохранить" Click="BtnSave_Click" Width="100" Padding="5" Margin="0,0,10,0" Background="#FF4A6D" Foreground="White"/>
+            <Button Content="Отмена" IsCancel="True" Width="90" Padding="5"/>
+        </StackPanel>
+    </Grid>
+</Window>
